@@ -1,0 +1,42 @@
+dizi = ['eren','ahmet','mehmet','kastamonu']
+def Dodo (sist):
+
+    try:
+            sayac=0                                     
+            while True:
+                print(dizi[sayac])
+                sayac+=1
+    except :
+        print(sayac)
+        return sayac
+        print(a)
+a=Dodo(dizi)
+print(type(a))
+
+
+def rsi(deger):
+    if deger<20 :
+        print('alım yap')
+    elif deger>80:
+        print('lot satışı yap')
+    else:
+        print('pozisyonu koru')
+                                        
+import random
+from hafta3 import rsi
+while True:
+    r=random.randint(1,100)
+    rsi(r)
+
+
+
+
+
+
+
+
+
+
+
+
+
